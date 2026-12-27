@@ -10,7 +10,7 @@ exactamente el tipo de cosa que el equipo de John Deere aprendió a
 verificar (dato de fuente no oficial) antes de usarlo en el pitch.
 """
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 
 import httpx
@@ -69,7 +69,7 @@ class RealNessieClient(NessieClient):
         payload = {
             "merchant_id": merchant_id,
             "medium": "balance",
-            "purchase_date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+            "purchase_date": datetime.now(UTC).strftime("%Y-%m-%d"),
             "amount": amount,
             "description": description,
             "status": "completed",

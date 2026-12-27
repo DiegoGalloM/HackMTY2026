@@ -12,7 +12,7 @@ hackathon es más que suficiente, no hace falta una base de datos aquí.
 
 import random
 import uuid
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from typing import Any
 
 from app.nessie.base import NessieClient
@@ -61,7 +61,7 @@ class MockNessieClient(NessieClient):
     def _generate_history(self, account_id: str, days: int) -> list[dict[str, Any]]:
         history = []
         for i in range(days):
-            date = datetime.now(timezone.utc) - timedelta(days=i)
+            date = datetime.now(UTC) - timedelta(days=i)
             history.append(
                 {
                     "id": str(uuid.uuid4()),
@@ -103,7 +103,7 @@ class MockNessieClient(NessieClient):
             "type": "purchase",
             "amount": amount,
             "description": description or f"Compra en {merchant_id}",
-            "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+            "date": datetime.now(UTC).strftime("%Y-%m-%d"),
             "status": "completed",
         }
         self._transactions.setdefault(account_id, []).insert(0, transaction)
