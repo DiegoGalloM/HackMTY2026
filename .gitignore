@@ -37,3 +37,10 @@ frontend/.playwright/
 # Snowflake schema export (temp.py)
 snowflake-out/
 temp.py
+
+# AI tool files (keep them local)
+.claude/
+.agents/
+.codex/
+.planning/
+CLAUDE.md

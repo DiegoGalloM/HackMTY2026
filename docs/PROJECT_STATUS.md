@@ -347,7 +347,7 @@ retoma, esta sección se reemplaza por el resultado verificado.
    real?** La versión anterior de este documento decía las dos cosas: "nunca se
    ha probado contra una cuenta real" y, más abajo, "núcleo financiero verificado
    de punta a punta contra Snowflake real". Evidencia indirecta que ya está en
-   el repo, sin conectarse: `snowflake-out/` (commit `702205e`, 2026-09-13)
+   el historial de git, sin conectarse: `snowflake-out/` (commit `702205e`, 2026-09-13)
    contiene un export de `HACKMTY.PUBLIC` con `BUSINESS_PROFILES` (5 filas),
    `USERS` (8) y `SCHEMA_MIGRATIONS` (2). Eso sugiere que los perfiles y
    usuarios sí se escribieron en una cuenta real en algún momento, **pero en ese
@@ -442,8 +442,6 @@ Sin tocar a propósito:
   aunque atribuye a `SNOWFLAKE_SETUP.md` y `FINANCIAL_CORE.md` la frase
   "verificado de punta a punta contra Snowflake real", que sólo estaba en la
   versión anterior de este archivo.
-- `docs/LLM_PROJECT_CONTEXT_PROMPT.md` y `snowflake-out/`. Son capturas de un
-  momento: su lista de observaciones es histórica.
 - La afirmación de rendimiento de `docs/FINANCIAL_CORE.md` (2–4 s por panel en
   Snowflake), que queda para la Fase 9.
 
