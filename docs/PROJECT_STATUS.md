@@ -3,7 +3,7 @@
 **Fecha de esta versión:** 2026-09-14
 **Commit auditado:** `96b3d6b` (`main`), más las correcciones sin commitear que
 se describen en [Reconciliación y CI](#reconciliación-y-ci-2026-09-14)
-**Cómo se obtuvo:** auditoría de la Fase 3 de [`ROADMAP_PULIDO.md`](./ROADMAP_PULIDO.md),
+**Cómo se obtuvo:** auditoría de la Fase 3 del pulido post-hackathon,
 **sólo en modo mock/sqlite** (`USE_SNOWFLAKE=false`, `USE_MOCK_NESSIE=true`, sin
 `backend/.env`, sin credenciales de Snowflake ni de Anthropic).
 **Versión anterior:** [`archive/PROJECT_STATUS_2026-09-13.md`](./archive/PROJECT_STATUS_2026-09-13.md)
@@ -307,7 +307,7 @@ Fase 11, 2026-09-15, en modo sqlite/mock.
   `ACCOUNTADMIN` hasta entonces.
 
 **README.** Tiene la sección "Si esto fuera un producto real", con las ideas
-evaluadas y no construidas (§11 del roadmap), y cada una apunta al código donde
+evaluadas y no construidas (Fase 11 del pulido), y cada una apunta al código donde
 entraría.
 
 ---
@@ -335,7 +335,7 @@ El código de las fases anteriores está en `main` y no depende de esta fase.
 aplica sola cuando Render despliega `main`. Es aditiva: sólo crea una tabla y no
 toca datos existentes.
 
-**Si se retoma:** los pasos siguen en la §9 de `ROADMAP_PULIDO.md`, en
+**Si se retoma:** los pasos están en la tabla de arriba, en
 `SNOWFLAKE_SETUP.md` (rol) y en la lista de abajo.
 
 ## ⏳ Sin verificar contra Snowflake real (Fase 9, pospuesta)
@@ -433,7 +433,6 @@ fines de mes, fin de año y 29 de febrero.
 | `docs/DEMO.md` | "¿Cuándo se me acaba el tinte?" → "¿y el esmalte?" | Pregunta completa; el asistente no guarda contexto |
 | `AGENTS.md` | Pantalla `Analisis` (ya no existe); "cuando el equipo decida la idea final…" | Árbol de pantallas y carpetas actual; sección de piezas heredadas (`services/insights.py`, `data/mock.ts`, routers de Nessie) |
 | `backend/tests/conftest.py` | Docstring: "con USE_SNOWFLAKE=true escriben en la tabla real" | Corregido: los stores siempre son de memoria |
-| `docs/ROADMAP_PULIDO.md` | §4 con premisa ya resuelta; §7 "119 backend" | Nota de actualización en §3 y §4 (tareas intactas); 133 backend |
 | Versión anterior de este archivo | "A medias", rama `feature/financial-literacy`, "113 + 25" y "119 + 29" en el mismo documento, prioridades de Gemini y Vultr | Archivada en `archive/` y reemplazada |
 
 Sin tocar a propósito:
@@ -496,4 +495,3 @@ por QR pagada desde `/#/pay/:token`.
 - Correr local: [`DEV.md`](./DEV.md) · setup y variables: [`CONTRIB.md`](./CONTRIB.md) ·
   incidencias: [`RUNBOOK.md`](./RUNBOOK.md) · despliegue en Render: [`DEPLOY.md`](./DEPLOY.md)
 - Snowflake real: [`SNOWFLAKE_SETUP.md`](./SNOWFLAKE_SETUP.md) (Fase 9)
-- Plan de pulido: [`ROADMAP_PULIDO.md`](./ROADMAP_PULIDO.md)

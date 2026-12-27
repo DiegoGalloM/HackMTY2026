@@ -16,6 +16,11 @@ Construido durante HackMTY 2026 para el track de Capital One (SMB Cash-Flow &
 Working Capital Intelligence), con Nessie (el sandbox bancario de Capital One)
 detrás de una interfaz intercambiable por un mock.
 
+<p align="center">
+  <a href="https://youtu.be/RyroXYIaMck"><img src="docs/video-demo.jpg" width="640" alt="Ver el video demo en YouTube (2 minutos, en español)"></a><br>
+  <a href="https://youtu.be/RyroXYIaMck">Ver el video demo (2 minutos)</a>
+</p>
+
 **En una frase:** la IA no calcula ni un peso. Los números salen de un motor
 contable de partida doble que se lleva solo, y el asistente sólo los explica.
 Si el modelo de lenguaje escribe una cifra que el motor no calculó, se descarta
@@ -30,7 +35,6 @@ por código antes de que el dueño la vea.
 - [`docs/SECURITY_CHECKLIST.md`](docs/SECURITY_CHECKLIST.md) — OWASP API Security Top 10: cómo se cubre cada riesgo y qué test lo vigila.
 - [`docs/DEV.md`](docs/DEV.md) y [`docs/CONTRIB.md`](docs/CONTRIB.md) — correr el proyecto, variables de entorno, tests.
 - [`docs/SNOWFLAKE_SETUP.md`](docs/SNOWFLAKE_SETUP.md), [`docs/DEPLOY.md`](docs/DEPLOY.md), [`docs/RUNBOOK.md`](docs/RUNBOOK.md) — Snowflake, despliegue en Render e incidencias.
-- [`docs/ROADMAP_PULIDO.md`](docs/ROADMAP_PULIDO.md) — plan de pulido post-hackathon.
 
 ## El problema
 
@@ -239,7 +243,7 @@ guarda en Snowflake.
   - la historia demo se construye en sqlite y se copia con inserciones
     multi-fila.
 
-La verificación de punta a punta contra la cuenta real (Fase 9 del roadmap) se
+La verificación de punta a punta contra la cuenta real (Fase 9 del pulido) se
 pospuso a propósito; ver [Estado y hoja de ruta](#estado-y-hoja-de-ruta).
 
 ## Seguridad
@@ -377,8 +381,7 @@ API Nessie). De esa etapa se conservan dos decisiones:
   y `USE_MOCK_NESSIE=true` cambia al mock sin tocar la lógica.
 - **CI desde el primer commit**, en vez de dejarlo para el final.
 
-Después del hackathon, el proyecto pasó por un pulido por fases
-([`docs/ROADMAP_PULIDO.md`](docs/ROADMAP_PULIDO.md)):
+Después del hackathon, el proyecto pasó por un pulido por fases:
 - auditoría y reconciliación de la documentación;
 - tests que ya no dependen de la fecha;
 - la tarjeta Cash Insight conectada de punta a punta;
@@ -392,8 +395,7 @@ Después del hackathon, el proyecto pasó por un pulido por fases
 
 - Estado verificado y lo que falta confirmar contra Snowflake real:
   [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md).
-- Plan de pulido post-hackathon: [`docs/ROADMAP_PULIDO.md`](docs/ROADMAP_PULIDO.md).
-  Están hechas todas las fases menos la 9.
+- Del pulido post-hackathon están hechas todas las fases menos la 9.
 - **Fase 9 (verificación contra Snowflake real), pospuesta a propósito.** El
   demo desplegado ya guarda en Snowflake, y es lo que la gente prueba. Correr
   esa fase implicaba modificar datos reales:
@@ -455,6 +457,9 @@ ya deja listo el punto donde entraría.
 
 ## Créditos y transparencia
 
+- Usamos agentes de IA (Claude Code y Codex) para escribir gran parte del
+  código, durante el hackathon y en el pulido posterior. En el pulido, una
+  persona del equipo revisó cada cambio antes de subirlo.
 - Todas las imágenes de la presentación (incluida la tarjeta de crédito y la
   fachada de oficina) fueron generadas con IA a partir de prompts que incluían
   "Capital One Business"; ninguna es una fotografía real, un render oficial ni

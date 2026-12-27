@@ -1,6 +1,6 @@
 // Los dos avisos de transparencia viven aquí para que la landing, la página
 // pública de pago y la franja de la app digan exactamente lo mismo que el
-// README (ver docs/ROADMAP_PULIDO.md, fases 1 y 8).
+// README (fases 1 y 8 del pulido).
 
 /** Lo mínimo que tiene que entender cualquiera que vea UNA sola pantalla. */
 export const DEMO_NOTICE =

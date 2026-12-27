@@ -9,8 +9,8 @@
 -- NO vive en backend/sql/ a propósito: el runner de migraciones aplica todo lo
 -- que hay ahí al arrancar, y crear roles y usuarios no es trabajo del backend
 -- (tests/test_snowflake_role_script.py lo vigila). Se corre UNA vez, a mano,
--- en un worksheet de Snowsight con una persona administradora. Es la Fase 9 de
--- docs/ROADMAP_PULIDO.md; el paso a paso está en docs/SNOWFLAKE_SETUP.md
+-- en un worksheet de Snowsight con una persona administradora. Es la Fase 9
+-- del pulido post-hackathon; el paso a paso está en docs/SNOWFLAKE_SETUP.md
 -- ("Rol de mínimo privilegio").
 --
 -- Antes de correrlo:

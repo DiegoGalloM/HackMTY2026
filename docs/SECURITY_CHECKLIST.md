@@ -1,6 +1,6 @@
 # Checklist de seguridad de la API (OWASP API Security Top 10, 2023)
 
-Pasada explícita de la Fase 7 de [`ROADMAP_PULIDO.md`](./ROADMAP_PULIDO.md),
+Pasada explícita de la Fase 7 del pulido post-hackathon,
 hecha el 2026-09-15 en modo sqlite/mock. Cada punto dice cómo se cubre y **qué
 test lo vigila en CI**: si alguien rompe una de estas garantías, el pipeline
 falla.
@@ -27,7 +27,7 @@ Leyenda: ✅ cubierto y probado · 🟡 decisión consciente o limitación conoc
 | API9 | Improper Inventory Management | ✅ corregido en esta pasada |
 | API10 | Unsafe Consumption of APIs | ✅ |
 
-Los tres puntos que pidió el roadmap explícitamente:
+Los tres puntos que se pidieron explícitamente:
 
 - **Inyección:** API8.
 - **Límites de tamaño de payload:** API4.

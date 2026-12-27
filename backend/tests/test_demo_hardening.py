@@ -1,7 +1,7 @@
 """
 Fase 5 del roadmap: costuras de datos y seguridad de un demo público.
 
-Cada bloque corresponde a un punto de docs/ROADMAP_PULIDO.md §5:
+Cada bloque corresponde a un punto de esa fase:
   - el audio de la encuesta no vive en la fila del perfil y caduca;
   - JWT_SECRET es obligatorio en producción;
   - las rutas públicas tienen límite de peticiones por IP.

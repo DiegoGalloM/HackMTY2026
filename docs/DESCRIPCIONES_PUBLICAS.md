@@ -1,7 +1,7 @@
 # Descripciones públicas del proyecto
 
 Textos listos para copiar donde se describa el proyecto fuera del repo. Todos
-cumplen la misma regla (fases 1 y 8 de [`ROADMAP_PULIDO.md`](./ROADMAP_PULIDO.md)):
+cumplen la misma regla (fases 1 y 8 del pulido post-hackathon):
 quien lea **sólo uno** tiene que entender que es una demo con dinero simulado y
 que no es un producto de Capital One.
 
@@ -104,4 +104,4 @@ Hay que hacerlo a mano:
       preview muestre la descripción nueva (sale de `og:description` en
       `frontend/index.html`, que ya dice "dinero simulado").
 - [ ] Presentación: pie de diapositivas y diapositiva final.
-- [ ] Descripción del video demo, si está publicado: la línea + el aviso completo.
+- [x] Descripción del [video demo](https://youtu.be/RyroXYIaMck).
